@@ -1,0 +1,7 @@
+{
+  "plugins": ["stylelint-copyright"],
+  "rules": {
+    "docusaurus/copyright-header": [true, { "header": "Copyright (c) cf-test" }],
+    "color-no-invalid-hex": true
+  }
+}
